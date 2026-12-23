@@ -4092,5 +4092,41 @@
     "negative": "Note: THC value of 552.3% appears to be a data entry error and should not be taken literally. At standard edible doses (5–10mg THC), potential side effects include dry mouth, drowsiness, impaired coordination, and anxiety or paranoia if over-consumed. New users should start with 2.5–5mg and wait at least 90 minutes before redosing.",
     "aroma": "These gummies carry a bright, tropical sweetness reminiscent of sun-ripened pineapple chunks and juicy mango slices, with a candy-like confection finish. The aroma is vibrant and fruit-forward, evoking a tropical vacation in every bite.",
     "misc": "No Coast Rosin is known for solventless rosin-based products, suggesting these gummies may be infused with high-quality rosin rather than distillate, potentially preserving more terpene character. Standard dosing for edibles is 5–10mg THC per piece for experienced users, with 2.5mg recommended for beginners. The THC percentage listed (552.3%) is almost certainly a labeling or data input error — consumers should verify actual per-piece milligram dosing directly on the product packaging before consuming."
+  },
+  "sw680852": {
+    "lineage": "GG4 (Gorilla Glue #4) x Blue Dream (Blueberry x Haze) — likely developed by Float Cannabis or a regional breeder; GG4 originally created by GG Strains LLC",
+    "therapeutic": "Stress relief, anxiety reduction, mild pain management, fatigue, depression, mood elevation, mild insomnia (evening use)",
+    "negative": "Dry mouth, dry eyes, possible anxiety or paranoia at high doses due to 31.2% THC, mild dizziness for low-tolerance users, potential couch-lock with heavy consumption",
+    "aroma": "A complex and inviting bouquet opens with sweet blueberry and floral notes carried by linalool and limonene, quickly undercut by the pungent, earthy skunk and chemical diesel funk inherited from GG4. A fresh piney backbone from pinene and a subtle spicy warmth from caryophyllene round out the profile, keeping it grounded and resinous.",
+    "misc": "Glue Dream is a resin-heavy indica-leaning hybrid combining GG4's legendary adhesive trichome density with Blue Dream's cerebral, mood-lifting sativa qualities, making it unusually uplifting for an indica-dominant at a potent 31.2% THC — well above the typical 22–26% range seen in most cuts. Buds are typically dense and chunky with a frosty, almost white trichome coating, deep green coloration, and amber pistils. Best consumed in the late afternoon or early evening when focus and euphoria are desired without full sedation; newcomers and low-tolerance consumers should approach this pre-roll with caution given its exceptional potency.",
+    "mood_ratings": {
+      "wind_down": 8,
+      "deep_sleep": 8,
+      "anxiety_relief": 6,
+      "lift_up": 3,
+      "get_creative": 4,
+      "get_social": 3,
+      "pain_body": 5,
+      "just_happy": 6,
+      "aphrodisiac": 4
+    }
+  },
+  "sw680858": {
+    "lineage": "Chem's Sister x Sour Dubb x Chocolate Diesel (GG Strains, originally bred by Joesy Whales and Lone Watcher)",
+    "therapeutic": "Chronic pain, muscle tension, stress, depression, anxiety, insomnia, appetite loss, fatigue",
+    "negative": "Dry mouth, dry eyes, potential couch-lock at higher doses, dizziness in low-tolerance users, mild paranoia possible with overconsumption",
+    "aroma": "An intensely pungent, diesel-forward nose with deep earthy undertones and surprising hints of dark roasted coffee and bittersweet chocolate. The chemical sharpness gives way to subtle pine resin on the exhale, creating a complex and memorable olfactory experience.",
+    "misc": "GG#4 (originally called Gorilla Glue #4) was bred by GG Strains and skyrocketed to fame after winning multiple Cannabis Cups in 2014, including first place at the High Times Jamaican World Cup. Buds are typically dense, frosty, and heavily coated in white trichomes — so sticky they reportedly gummed up breeders' scissors. At 19.5% THC, this Float Cannabis pre-roll sits within GG#4's typical range of 18–25%, making it approachable yet potent enough to deliver full-body relaxation alongside an uplifting cerebral buzz, best suited for late afternoon or evening use.",
+    "mood_ratings": {
+      "wind_down": 4,
+      "deep_sleep": 2,
+      "anxiety_relief": 4,
+      "lift_up": 7,
+      "get_creative": 3,
+      "get_social": 6,
+      "pain_body": 5,
+      "just_happy": 6,
+      "aphrodisiac": 5
+    }
   }
 }
