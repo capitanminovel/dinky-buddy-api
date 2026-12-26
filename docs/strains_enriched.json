@@ -4135,5 +4135,19 @@
     "negative": "NOTE: A THC value of 179.8% is a data error — THC cannot exceed 100%. Actual potency is unknown and should be verified with the retailer or COA. Potential side effects at high doses include anxiety, paranoia, rapid heart rate, dizziness, and impaired coordination. Edibles have delayed onset (30–120 min) making overconsumption a significant risk.",
     "aroma": "Expect a sweet, candy-forward aroma reminiscent of fruity cereal with sugary berry and tropical fruit notes. The scent profile is playful and dessert-like, likely enhanced by flavoring agents common in gummy-style edibles.",
     "misc": "IMPORTANT CONSUMER CAUTION: The listed THC of 179.8% is scientifically impossible and indicates a labeling or data entry error — do not use this figure for dosing decisions. Always request the verified Certificate of Analysis (COA) before consuming. With a CBD value of 4.0%, this product may offer a slightly balanced experience; start with the lowest recommended dose (typically 2.5–5mg THC) and wait at least 2 hours before redosing."
+  },
+  "sw682267": {
+    "lineage": "Pineapple Express is a sativa-dominant hybrid (60% sativa / 40% indica) bred by G13 Labs, crossing Trainwreck x Hawaiian. It was popularized by the 2008 Seth Rogen film of the same name.",
+    "therapeutic": "Stress relief, mild anxiety reduction, mood elevation, fatigue, mild pain management, appetite stimulation",
+    "negative": "Dry mouth, dry eyes, possible anxiety or paranoia at high doses, dizziness in low-tolerance users — edibles have delayed onset (30–90 min), overconsumption risk is elevated",
+    "aroma": "Tropical and citrus-forward with bright notes of fresh pineapple, mango, and cedar, underscored by a subtle earthy pine finish that keeps it grounded and refreshing.",
+    "misc": "NOTE: The listed THC of 190.5% is almost certainly a data entry error — no cannabis product can exceed 100% THC. The actual potency is likely 19.05mg THC per piece or 190.5mg total per package, which at 200mg total is consistent with the product name. At an estimated 10mg THC per gummy (a common dosing unit), beginners should start with half a gummy (5mg), wait at least 90 minutes before redosing, and consume in a comfortable, familiar setting. This is a daytime or early-evening product given Pineapple Express's uplifting, energetic sativa-leaning effects."
+  },
+  "sw682269": {
+    "lineage": "OG Kush-inspired flavored edible gummy by Tommy's Gummy's; 'Blue Raspberry' refers to the candy flavoring, not a genetic cross. No true plant lineage applies to this edible product.",
+    "therapeutic": "Pain relief, stress reduction, anxiety management, appetite stimulation, insomnia support, muscle relaxation",
+    "negative": "Note: THC percentage listed (195.6%) appears to be a data entry error — likely 19.56mg per piece or total mg mislabeled. At high doses: paranoia, anxiety, dizziness, dry mouth, sedation, impaired coordination. New users should start with 5–10mg and wait 90–120 minutes before redosing.",
+    "aroma": "These gummies carry a bright, tangy blue raspberry candy scent with sweet-tart artificial fruit notes layered over a subtle earthy cannabis undertone. The aroma is candy-forward and approachable, designed to mask the typical hemp flavor.",
+    "misc": "Tommy's Gummy's is a recreational edible brand producing flavored cannabis gummies. The 190mg total package likely contains multiple pieces; consumers should identify the per-piece dosing (commonly 5mg, 10mg, or 25mg per gummy) before consuming. Edibles have delayed onset of 45–120 minutes and longer duration (4–8 hours) compared to inhalation, making dosing patience critical — especially for tolerance-naive users."
   }
 }
