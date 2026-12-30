@@ -4149,5 +4149,185 @@
     "negative": "Note: THC percentage listed (195.6%) appears to be a data entry error — likely 19.56mg per piece or total mg mislabeled. At high doses: paranoia, anxiety, dizziness, dry mouth, sedation, impaired coordination. New users should start with 5–10mg and wait 90–120 minutes before redosing.",
     "aroma": "These gummies carry a bright, tangy blue raspberry candy scent with sweet-tart artificial fruit notes layered over a subtle earthy cannabis undertone. The aroma is candy-forward and approachable, designed to mask the typical hemp flavor.",
     "misc": "Tommy's Gummy's is a recreational edible brand producing flavored cannabis gummies. The 190mg total package likely contains multiple pieces; consumers should identify the per-piece dosing (commonly 5mg, 10mg, or 25mg per gummy) before consuming. Edibles have delayed onset of 45–120 minutes and longer duration (4–8 hours) compared to inhalation, making dosing patience critical — especially for tolerance-naive users."
+  },
+  "sw683612": {
+    "lineage": "Likely Trainwreck x Durban Poison or a Poison-family hybrid; 'Terp Poison' naming conventions suggest possible Ghost Train Haze or Green Poison lineage influence, though exact genetics are proprietary to Campfire Cannabis. Specific breeder cross not publicly confirmed.",
+    "therapeutic": "Depression, fatigue, ADD/ADHD, mild anxiety, creative blocks, social anxiety, low motivation, mood elevation",
+    "negative": "Dry mouth, dry eyes, possible paranoia or racing thoughts at higher doses, mild headache, not recommended for users sensitive to stimulating sativa effects or those prone to anxiety",
+    "aroma": "A bright, zesty burst of lemon-lime citrus leads the nose, undercut by a sweet candy-like sweetness reminiscent of lemon drops or sour belts. A subtle earthy herbal backbone from myrcene grounds the aroma, while terpinolene adds a faint floral-piney lift that keeps the profile lively and complex.",
+    "misc": "Campfire Cannabis is a Maine-based craft cultivator known for small-batch, terpene-forward offerings. The dominant terpene trio of Myrcene, Limonene, and Terpinolene is characteristic of uplifting, energetic sativa-leaning hybrids and typically corresponds to THC levels in the 20–26% range. This pre-roll is best suited for daytime or early evening use, ideal for creative sessions, social outings, or outdoor activities where focus and energy are desired.",
+    "mood_ratings": {
+      "wind_down": 6,
+      "deep_sleep": 4,
+      "anxiety_relief": 3,
+      "lift_up": 7,
+      "get_creative": 4,
+      "get_social": 6,
+      "pain_body": 3,
+      "just_happy": 5,
+      "aphrodisiac": 5
+    }
+  },
+  "sw684769": {
+    "lineage": "Girl Scout Cookies x Pink Panties (Mr. Sherbinski / Sherbinskis)",
+    "therapeutic": "Stress relief, anxiety, mild pain, depression, appetite stimulation, insomnia (at higher doses)",
+    "negative": "Dry mouth, dry eyes, dizziness, mild paranoia in sensitive users, couch-lock at higher doses",
+    "aroma": "Sunset Sherbert bursts with a rich, dessert-forward nose of sweet berries, citrus zest, and creamy sherbet candy underscored by earthy, slightly skunky undertones. Notes of fresh fruit and sugary confection linger on the exhale, making it one of the more aromatically complex hybrids in the Cookies family.",
+    "misc": "Sunset Sherbert was popularized by San Francisco breeder Mr. Sherbinski, who is also responsible for the Gelato line, and it carries strong Cookies-family genetics known for potency and bag appeal. Typical THC levels range from 18–24%, and buds are dense and colorful with deep greens, purple hues, and a generous coating of amber trichomes. Best suited for late afternoon or evening use, this indica-leaning hybrid delivers a balanced body-and-mind experience that eases tension without full sedation, making it ideal for unwinding after work or socializing in a low-key setting.",
+    "mood_ratings": {
+      "wind_down": 6,
+      "deep_sleep": 4,
+      "anxiety_relief": 4,
+      "lift_up": 3,
+      "get_creative": 3,
+      "get_social": 3,
+      "pain_body": 4,
+      "just_happy": 5,
+      "aphrodisiac": 3
+    }
+  },
+  "sw684683": {
+    "lineage": "Zkittlez x Gelato (Cookies Fam / Runtz crew, popularized by Yung LB and Plug Play)",
+    "therapeutic": "Stress relief, anxiety reduction, appetite stimulation, insomnia, mild pain management, mood elevation",
+    "negative": "Dry mouth, dry eyes, possible dizziness or paranoia at higher doses, couch-lock with prolonged use, may intensify appetite uncomfortably in some users",
+    "aroma": "An intensely sweet and tropical bouquet reminiscent of a bag of mixed fruit candy, layered with creamy, dessert-like undertones and a subtle earthy spice on the exhale. The nose opens with ripe apricot and citrus zest before settling into a lush, pineapple-forward sweetness that mirrors its Zkittlez parentage.",
+    "misc": "Runtz was originally bred by the Cookies Fam and the Runtz crew in California and was named Leafly's Strain of the Year in 2020, cementing its place as a modern classic. At 21.1% THC with a myrcene-dominant terpene profile, this Dogwalkers pre-roll leans toward the relaxing, sedative end of its hybrid spectrum, making it best suited for late afternoon or evening use. Buds typically display a visually striking mix of deep purples and forest greens blanketed in a thick, resinous coat of white trichomes, reflecting its Gelato heritage.",
+    "mood_ratings": {
+      "wind_down": 7,
+      "deep_sleep": 4,
+      "anxiety_relief": 4,
+      "lift_up": 6,
+      "get_creative": 3,
+      "get_social": 5,
+      "pain_body": 5,
+      "just_happy": 6,
+      "aphrodisiac": 5
+    }
+  },
+  "sw684704": {
+    "lineage": "Blue Flame OG x Blue Zushi (Dogwalkers / Schwazze proprietary cross); Blue Flame OG is a cross of Blue Dream x Flame OG, while Blue Zushi is a cross of Zkittlez x Kush Mints, bringing together heavy OG and exotic Zushi genetics",
+    "therapeutic": "Stress relief, anxiety reduction, mild depression, appetite stimulation, mild pain management, fatigue, creative blocks",
+    "negative": "Dry mouth, dry eyes, possible paranoia or anxiety at high doses due to elevated THC (25.8%), mild dizziness for low-tolerance users, potential couch-lock with heavy consumption",
+    "aroma": "VelcroZ opens with a burst of sweet blueberry and ripe berry fruit layered over a sharp, fuel-driven diesel backbone, finishing with a subtle grind of black pepper and earthy spice that lingers on the exhale. The combination creates a complex, dessert-meets-gas olfactory profile that is both inviting and pungent.",
+    "misc": "VelcroZ is a Dogwalkers house strain under the Schwazze brand umbrella, bred specifically for their pre-roll lineup and optimized for consistent potency in the mid-to-upper 25% THC range. Buds typically display dense, resin-caked structure with deep green and purple hues inherited from its Zkittlez and Kush Mints ancestry via Blue Zushi, often coated in a thick trichome layer. Best suited for evening or late-afternoon use given its calming and euphoric profile; ideal for consumers seeking a mood lift without full sedation, though novice users should approach this 25.8% THC offering with moderation.",
+    "mood_ratings": {
+      "wind_down": 7,
+      "deep_sleep": 4,
+      "anxiety_relief": 4,
+      "lift_up": 6,
+      "get_creative": 3,
+      "get_social": 5,
+      "pain_body": 5,
+      "just_happy": 5,
+      "aphrodisiac": 4
+    }
+  },
+  "sw684733": {
+    "lineage": "Likely derived from Orange-dominant genetics, potentially crossing strains such as Orange Cookies, Clementine, or Agent Orange with an uplifting Sativa-hybrid backbone; exact breeder lineage for Dogwalkers' proprietary 'Apex Orange' is not publicly disclosed, though Dogwalkers (a subsidiary of Columbia Care / Schwazze) is known for curating high-potency house strains",
+    "therapeutic": "Stress relief, mood elevation, mild anxiety reduction, fatigue, depression, creative blocks, low-energy states",
+    "negative": "Dry mouth, dry eyes, mild paranoia or racing thoughts at high doses, potential anxiety in THC-sensitive users, dizziness; not recommended for novice consumers given 26.5% THC",
+    "aroma": "Bright and zesty citrus bursts lead the nose with notes of fresh-squeezed orange rind and tangerine, underscored by a subtle earthy sweetness and a faint floral undertone that rounds out the profile. The overall experience is clean, vibrant, and invigorating — reminiscent of a sun-warmed orange grove.",
+    "misc": "Dogwalkers is a well-distributed pre-roll brand known for consistent quality and tightly rolled 1g joints, often utilizing proprietary in-house cultivar blends. At 26.5% THC, Apex Orange sits on the higher end of potency and is best suited for experienced consumers seeking a daytime or early-evening sativa-leaning experience without heavy sedation. Expect energizing, euphoric, and sociable effects ideal for creative activities, outdoor pursuits, or social settings.",
+    "mood_ratings": {
+      "wind_down": 4,
+      "deep_sleep": 3,
+      "anxiety_relief": 4,
+      "lift_up": 5,
+      "get_creative": 4,
+      "get_social": 4,
+      "pain_body": 4,
+      "just_happy": 5,
+      "aphrodisiac": 4
+    }
+  },
+  "sw684738": {
+    "lineage": "Likely derived from Gelato x Zkittlez or related Cookie/Sherbet crosses; exact genetic documentation is limited, but Gogurtz is associated with the emerging 'Gurtz' family of strains popular in craft cannabis circles, possibly connected to Seed Junky Genetics or similar West Coast breeders",
+    "therapeutic": "Stress relief, anxiety reduction, mild pain management, insomnia, mood elevation, appetite stimulation",
+    "negative": "Dry mouth, dry eyes, potential couch-lock at higher doses, dizziness or paranoia in THC-sensitive users, sedation that may impair productivity",
+    "aroma": "Gogurtz delivers a creamy, yogurt-like sweetness reminiscent of its namesake, layered with fruity berry and tropical candy notes undercut by a subtle earthy musk. On the exhale, hints of vanilla and tangy citrus linger, creating an inviting and dessert-forward olfactory experience.",
+    "misc": "At 27.5% THC, Gogurtz sits on the higher end of potency and is best suited for experienced consumers or those with moderate-to-high tolerance. Buds are typically dense and resin-coated with purple hues and orange pistils, reflecting its likely Gelato heritage. Best consumed in the evening or late afternoon given its indica-leaning calming and comforting profile; novice users should start slowly to avoid overconsumption.",
+    "mood_ratings": {
+      "wind_down": 5,
+      "deep_sleep": 4,
+      "anxiety_relief": 4,
+      "lift_up": 3,
+      "get_creative": 3,
+      "get_social": 3,
+      "pain_body": 4,
+      "just_happy": 4,
+      "aphrodisiac": 3
+    }
+  },
+  "sw684744": {
+    "lineage": "Durban Poison x Zkittlez (likely &Shine proprietary cross or regional interpretation; exact breeder unconfirmed)",
+    "therapeutic": "Stress relief, depression, fatigue, mild anxiety, ADD/ADHD symptom management, mood elevation",
+    "negative": "Dry mouth, dry eyes, mild paranoia or racing thoughts at higher doses, potential headache with overconsumption; not ideal for anxiety-prone users sensitive to sativa-dominant highs",
+    "aroma": "Durban Z offers a vibrant fusion of sweet tropical fruit and candy-like notes from its Zkittlez heritage layered over the sharp, earthy, anise-tinged spice of Durban Poison. Expect a bright, citrus-forward exhale with subtle pine resin and a lingering sweetness on the palate.",
+    "misc": "Durban Z is a sativa-leaning hybrid that marries the legendary landrace energy of Durban Poison — famed for its clear-headed, productive buzz — with the fruity, resin-rich Zkittlez, resulting in a strain well-suited for daytime and social use. At 24.9% THC, it sits on the higher end of potency and is best approached with moderate dosing by newer consumers. &Shine's pre-roll format suggests a craft-focused presentation; the buds typically display forest green hues with orange pistils and a moderate-to-heavy trichome coating reflective of both parent strains.",
+    "mood_ratings": {
+      "wind_down": 4,
+      "deep_sleep": 2,
+      "anxiety_relief": 4,
+      "lift_up": 5,
+      "get_creative": 4,
+      "get_social": 4,
+      "pain_body": 3,
+      "just_happy": 5,
+      "aphrodisiac": 4
+    }
+  },
+  "sw684753": {
+    "lineage": "GMO Cookies (Girl Scout Cookies x Chemdawg) x Kush Mints (Animal Mints x Bubba Kush) — bred by Seed Junky Genetics and popularized within the Cookies family ecosystem",
+    "therapeutic": "Insomnia, chronic pain, stress, anxiety, muscle tension, appetite stimulation",
+    "negative": "Dry mouth, dry eyes, potential dizziness or paranoia at high doses, heavy couch-lock, not recommended for daytime use or novice consumers due to potency",
+    "aroma": "A pungent, fuel-forward blast of diesel and garlic opens immediately, giving way to a cool, refreshing mint undertone layered over subtle earthy sweetness. The chemical edge is sharp and unmistakable, reminiscent of GMO's signature funk with a clean minty finish that lingers on the exhale.",
+    "misc": "OMG is a logical acronym for a cross that hits hard and fast — with 24.5% THC, it sits at the upper end of its typical 20–26% range and is best reserved for evening or nighttime sessions. Buds tend to be dense and trichome-heavy with deep green hues and purple undertones, often sticky to the touch with a generous resin coat. &Shine's pre-roll presentation makes this a convenient choice for experienced consumers seeking deep relaxation and sleep support, though newcomers should approach with caution given its potency and sedating terpene profile.",
+    "mood_ratings": {
+      "wind_down": 4,
+      "deep_sleep": 2,
+      "anxiety_relief": 4,
+      "lift_up": 8,
+      "get_creative": 3,
+      "get_social": 7,
+      "pain_body": 5,
+      "just_happy": 6,
+      "aphrodisiac": 6
+    }
+  },
+  "sw684694": {
+    "lineage": "GSC (Girl Scout Cookies) x Face Off OG (Archive Seed Bank) — GSC itself is OG Kush x Durban Poison, developed by the Cookies Family; Face Off OG is a rare indica bred by Archive Seed Bank",
+    "therapeutic": "Chronic pain, muscle tension, insomnia, anxiety, stress relief, appetite stimulation, depression",
+    "negative": "Dry mouth, dry eyes, dizziness at high doses, potential couch-lock, may cause heightened anxiety or paranoia in THC-sensitive users, sedation can be overwhelming for novice consumers",
+    "aroma": "Do Si Dos delivers a pungent, dank blend of sweet floral earthiness layered over sharp lime and nag champa-like incense notes. Beneath the sweetness lies a heavy, kushy musk with hints of pine and a faint powdery cookie dough finish.",
+    "misc": "Do Si Dos was originally bred by Archive Seed Bank and has become a cornerstone Cookies-era strain, winning multiple awards including recognition at the Emerald Cup. Typical flower THC ranges from 19–30%, making this 87% THC vape concentrate a highly potent extract suited for experienced consumers. Best consumed in the evening or nighttime given its heavily sedating indica-leaning effects; novice users should approach this vape with low, controlled puffs and ample time between doses.",
+    "mood_ratings": {
+      "wind_down": 6,
+      "deep_sleep": 5,
+      "anxiety_relief": 5,
+      "lift_up": 3,
+      "get_creative": 3,
+      "get_social": 3,
+      "pain_body": 5,
+      "just_happy": 4,
+      "aphrodisiac": 3
+    }
+  },
+  "sw684705": {
+    "lineage": "Gelato 25 x South Florida OG (Cookies Fam / Sherbinski collaboration)",
+    "therapeutic": "Stress relief, anxiety reduction, mild pain management, appetite stimulation, mood elevation",
+    "negative": "Dry mouth, dry eyes, possible paranoia or anxiety at high doses, couch-lock with heavy consumption, dizziness for low-tolerance users",
+    "aroma": "Biscotti delivers a rich, bakery-like bouquet of sweet cookies and almond biscotti layered over earthy, diesel undertones with subtle notes of vanilla and dark chocolate. A faint spicy herbal quality rounds out the nose, making it one of the more complex and indulgent-smelling strains in the Cookies family.",
+    "misc": "Biscotti was popularized by the Cookies Fam and has become a staple in the premium cannabis market, known for its dense, frosty buds with deep purple hues and a heavy trichome coating. At 89.7% THC in this vape concentrate, this is an extremely potent product best suited for experienced consumers — novices should approach with caution and start with a single small puff. Best enjoyed in the evening or on a relaxing day off, as its indica-leaning hybrid effects tend toward full-body relaxation and calm euphoria rather than energetic productivity.",
+    "mood_ratings": {
+      "wind_down": 5,
+      "deep_sleep": 4,
+      "anxiety_relief": 4,
+      "lift_up": 3,
+      "get_creative": 3,
+      "get_social": 3,
+      "pain_body": 4,
+      "just_happy": 4,
+      "aphrodisiac": 3
+    }
   }
 }
